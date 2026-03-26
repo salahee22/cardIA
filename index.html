@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing Card</title>
+  <link rel="stylesheet" href="styles.css">
+
+
+</head>
+<body>
+ 
+  <div>
+    <div class="demo-wrap">
+ 
+      <!-- CARTE 1 — Basic -->
+      <article class="pricing-card" aria-label="Plan Basic">
+        <div class="pricing-card__header">
+          <span class="pricing-card__badge">Basic</span>
+          <h2 class="pricing-card__title">Plan Démarrage</h2> <!-- corrigé : </h2> manquait -->
+          <p class="pricing-card__subtitle">Idéal pour débuter</p>
+        </div>
+        <div class="pricing-card__price">
+          <span class="pricing-card__price-currency">$</span>
+          <span class="pricing-card__price-amount">9.99</span>
+          <span class="pricing-card__price-period">/ mois</span>
+        </div>
+        <hr class="pricing-card__divider">
+        <ul class="pricing-card__features">
+          <li class="pricing-card__feature">
+            <svg class="pricing-card__feature-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 8l3.5 3.5L13 4.5"/>
+            </svg>
+            1 Go de stockage
+          </li>
+          <li class="pricing-card__feature">
+            <svg class="pricing-card__feature-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 8l3.5 3.5L13 4.5"/>
+            </svg>
+            Support de base
+          </li>
+          <li class="pricing-card__feature">
+            <svg class="pricing-card__feature-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 8l3.5 3.5L13 4.5"/>
+            </svg>
+            Toutes les fonctionnalités cœur
+          </li>
+        </ul>
+        <button class="pricing-card__btn" onclick="handleClick(this, 'Basic')">
+          Démarrer l'essai gratuit
+        </button>
+      </article>
+ 
+      <!-- CARTE 2 — Pro (variante populaire) -->
+      <article class="pricing-card pricing-card--featured pricing-card--pro" aria-label="Plan Pro">
+        <div class="pricing-card__header">
+          <span class="pricing-card__badge">⭑ Populaire</span>
+          <h2 class="pricing-card__title">Plan Pro</h2>
+          <p class="pricing-card__subtitle">Pour les équipes qui grandissent</p>
+        </div>
+        <div class="pricing-card__price">
+          <span class="pricing-card__price-currency">$</span>
+          <span class="pricing-card__price-amount">29</span>
+          <span class="pricing-card__price-period">/ mois</span>
+        </div>
+        <hr class="pricing-card__divider">
+        <ul class="pricing-card__features">
+          <li class="pricing-card__feature">
+            <svg class="pricing-card__feature-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 8l3.5 3.5L13 4.5"/>
+            </svg>
+            50 Go de stockage
+          </li>
+          <li class="pricing-card__feature">
+            <svg class="pricing-card__feature-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 8l3.5 3.5L13 4.5"/>
+            </svg>
+            Support prioritaire 24h/7j
+          </li>
+          <li class="pricing-card__feature">
+            <svg class="pricing-card__feature-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 8l3.5 3.5L13 4.5"/>
+            </svg>
+            Analytics avancés
+          </li>
+          <li class="pricing-card__feature">
+            <svg class="pricing-card__feature-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 8l3.5 3.5L13 4.5"/>
+            </svg>
+            Intégrations API
+          </li>
+        </ul>
+        <button class="pricing-card__btn" onclick="handleClick(this, 'Pro')">
+          Commencer avec Pro
+        </button>
+      </article>
+ 
+      <!-- CARTE 3 — Enterprise -->
+      <article class="pricing-card pricing-card--enterprise" aria-label="Plan Enterprise">
+        <div class="pricing-card__header">
+          <span class="pricing-card__badge">Enterprise</span>
+          <h2 class="pricing-card__title">Plan Entreprise</h2>
+          <p class="pricing-card__subtitle">Solutions sur mesure</p>
+        </div>
+        <div class="pricing-card__price">
+          <span class="pricing-card__price-amount" style="font-size: 26px; margin-top: 5px;">Sur devis</span>
+        </div>
+        <hr class="pricing-card__divider">
+        <ul class="pricing-card__features">
+          <li class="pricing-card__feature">
+            <svg class="pricing-card__feature-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 8l3.5 3.5L13 4.5"/>
+            </svg>
+            Stockage illimité
+          </li>
+          <li class="pricing-card__feature">
+            <svg class="pricing-card__feature-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 8l3.5 3.5L13 4.5"/>
+            </svg>
+            SLA garanti 99.9%
+          </li>
+          <li class="pricing-card__feature">
+            <svg class="pricing-card__feature-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 8l3.5 3.5L13 4.5"/>
+            </svg>
+            Manager dédié
+          </li>
+          <li class="pricing-card__feature">
+            <svg class="pricing-card__feature-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 8l3.5 3.5L13 4.5"/>
+            </svg>
+            Déploiement on-premise
+          </li>
+        </ul>
+        <button class="pricing-card__btn" onclick="handleClick(this, 'Enterprise')">
+          Contacter les ventes
+        </button>
+      </article>
+ 
+    </div>
+ 
+    <p id="feedback"></p>
+  </div>
+ <script src="script.js"></script>
+ 
+ 
+</body>
+</html>
